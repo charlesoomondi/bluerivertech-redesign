@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blue River Technology Solutions — Eastern Africa's Premier FinTech Partner</title>
+  <meta name="description" content="Blue River Tech delivers value-adding automation in Banking, Retail, Security and IT sectors across Kenya and Uganda." />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1/src/index.js"></script>
+  <style>
+    /* Page-specific tweaks */
+    .hero-eyebrow { margin-bottom: .25rem; }
+    .about-split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+    .about-img {
+      border-radius: var(--r-2xl);
+      overflow: hidden;
+      aspect-ratio: 1 / 1;
+      position: relative;
+      background: linear-gradient(148deg, #DDE8F5 0%, #C8DEEE 100%);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .about-img-icon {
+      width: 120px; height: 120px;
+      background: linear-gradient(135deg, var(--blue), var(--teal));
+      border-radius: 28px;
+      display: grid; place-items: center;
+      color: white; font-size: 3rem;
+      box-shadow: 0 24px 56px rgba(26,111,168,.35);
+    }
+    .about-years-badge {
+      position: absolute;
+      bottom: 2rem; right: 2rem;
+      background: white;
+      border-radius: var(--r-xl);
+      padding: 1rem 1.375rem;
+      box-shadow: var(--shadow-md);
+      text-align: center;
+    }
+    .about-years-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: -.04em;
+      line-height: 1;
+    }
+    .about-years-lbl { font-size: .7rem; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: .05em; margin-top: .25rem; }
+
+    @media (max-width: 900px) {
+      .about-split { grid-template-columns: 1fr; gap: 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="nav-logo-icon">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M3 14C5 14 6 11 9 10C12 9 14 7 15 4" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="9" cy="10" r="2.5" fill="white" fill-opacity=".3" stroke="white" stroke-width="1.5"/>
+        </svg>
+      </div>
+      Blue River
+    </a>
+    <div class="nav-links">
+      <a href="banking-solutions.html" class="nav-link">Banking</a>
+      <a href="retail-solutions.html" class="nav-link">Retail</a>
+      <a href="software.html" class="nav-link">Software</a>
+      <a href="support.html" class="nav-link">Support</a>
+      <a href="about.html" class="nav-link">About</a>
+    </div>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary btn-sm">Get in Touch</a>
+    </div>
+    <button class="nav-hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="nav-mobile" id="navMobile">
+  <button class="nav-mobile-close" aria-label="Close menu">&times;</button>
+  <a href="index.html" class="nav-link active">Home</a>
+  <a href="banking-solutions.html" class="nav-link">Banking</a>
+  <a href="retail-solutions.html" class="nav-link">Retail</a>
+  <a href="software.html" class="nav-link">Software</a>
+  <a href="support.html" class="nav-link">Support</a>
+  <a href="about.html" class="nav-link">About</a>
+  <a href="contact.html" class="nav-link">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero container">
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="tag"><span class="tag-dot"></span>Eastern Africa's Premier Tech Partner</span>
+    </div>
+    <h1 class="hero-title">
+      Powering <em>Financial</em><br>& Retail<br>Infrastructure
+    </h1>
+    <p class="body-lg">
+      Blue River Tech delivers value-adding business automation solutions across Banking, Retail, Security and IT sectors in Kenya and Uganda — built on global best practice.
+    </p>
+    <div class="hero-actions">
+      <a href="banking-solutions.html" class="btn btn-accent">
+        <i class="ph ph-bank"></i> Explore Solutions
+      </a>
+      <a href="contact.html" class="btn btn-outline">
+        Talk to an Expert <i class="ph ph-arrow-right"></i>
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-val"><span data-counter data-target="20" data-suffix="+">20+</span></div>
+        <div class="hero-stat-lbl">Companies Served</div>
+      </div>
+      <div>
+        <div class="hero-stat-val"><span data-counter data-target="2" data-suffix="">2</span></div>
+        <div class="hero-stat-lbl">Countries</div>
+      </div>
+      <div>
+        <div class="hero-stat-val"><span data-counter data-target="12" data-suffix="+">12+</span></div>
+        <div class="hero-stat-lbl">Years Operating</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating visual cards -->
+  <div class="hero-visual">
+    <div class="hero-bg-blob"></div>
+
+    <!-- Card A: Live deployments -->
+    <div class="fcard fcard-a">
+      <div class="fcard-label">Live Deployments</div>
+      <div class="fcard-val">47<span style="font-size:1rem;color:var(--text-muted)"> ATMs</span></div>
+      <div class="fcard-sub">Across Kenya &amp; Uganda</div>
+      <div style="margin-top:.75rem; height:3px; background:var(--bg-alt); border-radius:2px; overflow:hidden;">
+        <div style="width:78%; height:100%; background:linear-gradient(to right,var(--blue),var(--teal)); border-radius:2px;"></div>
+      </div>
+    </div>
+
+    <!-- Card B: Status -->
+    <div class="fcard fcard-b">
+      <div class="fcard-icon"><i class="ph ph-check-circle"></i></div>
+      <div class="fcard-list">
+        <div class="fcard-row"><div class="fcard-dot"></div><span class="fcard-text">Core Banking Integrated</span></div>
+        <div class="fcard-row"><div class="fcard-dot"></div><span class="fcard-text">CDM Software Active</span></div>
+        <div class="fcard-row"><div class="fcard-dot"></div><span class="fcard-text">24/7 Monitoring On</span></div>
+      </div>
+    </div>
+
+    <!-- Card C: Clients -->
+    <div class="fcard fcard-c">
+      <div class="fcard-label">Trusted By</div>
+      <div class="fcard-list-item">KCB Bank</div>
+      <div class="fcard-list-item">Bank of Africa</div>
+      <div class="fcard-list-item">Diamond Trust Bank</div>
+      <div class="fcard-list-item">Naivas Supermarket</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS STRIP -->
+<section class="stats-strip">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item reveal">
+        <div class="stat-val"><span data-counter data-target="20" data-suffix="+">20+</span></div>
+        <div class="stat-lbl">Companies Served</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-1">
+        <div class="stat-val"><em>2</em></div>
+        <div class="stat-lbl">Countries — Kenya &amp; Uganda</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-2">
+        <div class="stat-val"><span data-counter data-target="2011" data-suffix="">2011</span></div>
+        <div class="stat-lbl">Year Founded</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-3">
+        <div class="stat-val"><span data-counter data-target="12" data-suffix="+">12+</span></div>
+        <div class="stat-lbl">Years of Excellence</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT SNIPPET -->
+<section class="section bg-surface">
+  <div class="container">
+    <div class="about-split">
+      <div class="about-img reveal">
+        <div class="about-img-icon"><i class="ph ph-buildings"></i></div>
+        <div class="about-years-badge">
+          <div class="about-years-num">12</div>
+          <div class="about-years-lbl">Years Strong</div>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <div class="section-header" style="margin-bottom:1.5rem">
+          <span class="tag" style="margin-bottom:.875rem;display:inline-flex"><span class="tag-dot"></span>Our Mission</span>
+          <h2 class="display-md">Built for the<br>African market.</h2>
+        </div>
+        <p class="body-lg" style="margin-bottom:1.5rem">
+          Founded in 2011, Blue River Technology Solutions was established to bridge the gap between global financial technology and the operational realities of Eastern African institutions.
+        </p>
+        <p class="body-md" style="margin-bottom:2rem">
+          We partner with leading global OEMs to deliver ATMs, POS systems, cash management solutions, and bespoke software — backed by first and second line maintenance for seamless uptime.
+        </p>
+        <div class="feature-list" style="margin-bottom:2rem">
+          <div class="feature-item"><span class="feature-check"><i class="ph ph-check" style="font-size:.875rem"></i></span>Global OEM partnerships established 2012</div>
+          <div class="feature-item"><span class="feature-check"><i class="ph ph-check" style="font-size:.875rem"></i></span>Core banking integration across 4 major banks</div>
+          <div class="feature-item"><span class="feature-check"><i class="ph ph-check" style="font-size:.875rem"></i></span>First CDM deployment in Kenya market, 2014</div>
+        </div>
+        <a href="about.html" class="btn btn-primary">Our Story <i class="ph ph-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES OVERVIEW -->
+<section class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="tag" style="margin-bottom:.875rem;display:inline-flex"><span class="tag-dot"></span>What We Offer</span>
+      <h2 class="display-md">Four pillars.<br>One trusted partner.</h2>
+      <p class="body-lg" style="margin-top:.875rem">Comprehensive technology solutions designed around the specific demands of financial services and retail operations in Eastern Africa.</p>
+    </div>
+
+    <div class="services-asymmetric">
+      <!-- Featured: Banking -->
+      <div class="svc-card featured reveal">
+        <div class="svc-icon"><i class="ph ph-bank"></i></div>
+        <h3 class="svc-title">Banking Hardware Solutions</h3>
+        <p class="svc-desc" style="flex:1">
+          Full-spectrum hardware for financial institutions — from Automated Teller Machines and Bulk Cash Deposit Machines to cheque printing systems and banknote counters. Deployed and maintained across Kenya and Uganda.
+        </p>
+        <div class="feature-list" style="margin-top:.5rem">
+          <div class="feature-item" style="color:rgba(255,255,255,.6)"><span class="feature-check" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.1);color:var(--teal-light)"><i class="ph ph-check" style="font-size:.875rem"></i></span>ATMs &amp; Cash Recyclers</div>
+          <div class="feature-item" style="color:rgba(255,255,255,.6)"><span class="feature-check" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.1);color:var(--teal-light)"><i class="ph ph-check" style="font-size:.875rem"></i></span>Bulk Cash Deposit Machines</div>
+          <div class="feature-item" style="color:rgba(255,255,255,.6)"><span class="feature-check" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.1);color:var(--teal-light)"><i class="ph ph-check" style="font-size:.875rem"></i></span>Cheque &amp; Note Sorters</div>
+        </div>
+        <a href="banking-solutions.html" class="svc-link">Explore Banking <i class="ph ph-arrow-right"></i></a>
+      </div>
+
+      <!-- Retail -->
+      <div class="svc-card reveal reveal-delay-1">
+        <div class="svc-icon"><i class="ph ph-storefront"></i></div>
+        <h3 class="svc-title">Retail Solutions</h3>
+        <p class="svc-desc">POS terminals, smart vending, and holographic marketing displays — technology that converts footfall into revenue.</p>
+        <a href="retail-solutions.html" class="svc-link">Explore Retail <i class="ph ph-arrow-right"></i></a>
+      </div>
+
+      <!-- Software -->
+      <div class="svc-card reveal reveal-delay-2">
+        <div class="svc-icon"><i class="ph ph-code"></i></div>
+        <h3 class="svc-title">Software &amp; SaaS</h3>
+        <p class="svc-desc">CDM software, core banking integration, central monitoring, and AI-driven cash optimisation built for scale.</p>
+        <a href="software.html" class="svc-link">Explore Software <i class="ph ph-arrow-right"></i></a>
+      </div>
+
+      <!-- Support -->
+      <div class="svc-card reveal reveal-delay-3" style="grid-column: 2;">
+        <div class="svc-icon"><i class="ph ph-headset"></i></div>
+        <h3 class="svc-title">Support Services</h3>
+        <p class="svc-desc">First and second line maintenance, single line managed service, and structured training &amp; project delivery.</p>
+        <a href="support.html" class="svc-link">Explore Support <i class="ph ph-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENT LOGOS MARQUEE -->
+<section class="section bg-surface" style="padding-block: 3.5rem">
+  <div class="container" style="margin-bottom:2rem">
+    <p class="label" style="text-align:center; margin-bottom:.5rem">Trusted By</p>
+    <p class="heading-md" style="text-align:center; color:var(--text-primary)">Leading institutions in East Africa</p>
+  </div>
+  <div class="marquee reveal">
+    <div class="marquee-track">
+      <!-- Set 1 -->
+      <div class="marquee-pill"><span class="marquee-pill-dot"></span>Bank of Africa</div>
+      <div class="marquee-pill"><span class="marquee-pill-dot"></span>KCB Bank</div>
+      <div class="marquee-pill"><span class="marquee-pill-dot"></span>Diamond Trust Bank</div>
+      <div class="marquee-pill"><span class="marquee-pill-dot"></span>Naivas Supermarket</div>
+      <div class="marquee-pill"><span class="marquee-pill-dot"></span>Equity Bank</div>
+      <div class="marquee-pill"><span class="marquee-pill-dot"></span>Co-operative Bank</div>
+      <div class="marquee-pill"><span class="marquee-pill-dot"></span>Stanbic Bank Uganda</div>
+      <div class="marquee-pill"><span class="marquee-pill-dot"></span>I&amp;M Bank</div>
+      <!-- Duplicate for seamless loop -->
+      <div class="marquee-pill"><span class="marquee-pill-dot"></span>Bank of Africa</div>
+      <div class="marquee-pill"><span class="marquee-pill-dot"></span>KCB Bank</div>
+      <div class="marquee-pill"><span class="marquee-pill-dot"></span>Diamond Trust Bank</div>
+      <div class="marquee-pill"><span class="marquee-pill-dot"></span>Naivas Supermarket</div>
+      <div class="marquee-pill"><span class="marquee-pill-dot"></span>Equity Bank</div>
+      <div class="marquee-pill"><span class="marquee-pill-dot"></span>Co-operative Bank</div>
+      <div class="marquee-pill"><span class="marquee-pill-dot"></span>Stanbic Bank Uganda</div>
+      <div class="marquee-pill"><span class="marquee-pill-dot"></span>I&amp;M Bank</div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="tag" style="margin-bottom:.875rem;display:inline-flex"><span class="tag-dot"></span>Client Feedback</span>
+      <h2 class="display-md">What our partners say.</h2>
+    </div>
+    <div class="testi-layout reveal">
+      <div class="testi-featured">
+        <div class="testi-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testi-quote">
+          Blue River's CDM solution transformed how we handle bulk cash at our branches. The integration with our core banking system was seamless and the ongoing support has been outstanding. They genuinely understand the operational pressures of a tier-1 bank in East Africa.
+        </p>
+        <div class="testi-author">
+          <div class="testi-avatar">NM</div>
+          <div>
+            <div class="testi-name">Njeru Mwangi</div>
+            <div class="testi-role">Head of Branch Operations, KCB Bank Kenya</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-side">
+        <div class="testi-card">
+          <div class="testi-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="testi-quote">
+            Our ATM uptime improved significantly after switching to Blue River's maintenance contract. Their response times are genuinely faster than any previous vendor we used.
+          </p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background: linear-gradient(135deg, var(--navy), var(--blue))">AO</div>
+            <div>
+              <div class="testi-name">Amina Odhiambo</div>
+              <div class="testi-role">IT Director, Diamond Trust Bank</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">
+            <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+          </div>
+          <p class="testi-quote">
+            The POS rollout across our stores was handled professionally. The team understood our retail environment and the holographic units have been a real differentiator on the floor.
+          </p>
+          <div class="testi-author">
+            <div class="testi-avatar" style="background: linear-gradient(135deg, #0EA5C9, #22C4E8)">RK</div>
+            <div>
+              <div class="testi-name">Reuben Kariuki</div>
+              <div class="testi-role">Operations Manager, Naivas Supermarket</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MILESTONES TIMELINE -->
+<section class="section bg-surface">
+  <div class="container">
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap: 5rem; align-items:start;">
+      <div class="reveal">
+        <div class="section-header" style="margin-bottom:0">
+          <span class="tag" style="margin-bottom:.875rem;display:inline-flex"><span class="tag-dot"></span>Our Journey</span>
+          <h2 class="display-md">A decade of<br>milestones.</h2>
+          <p class="body-lg" style="margin-top:.875rem">From a startup in Nairobi to a trusted technology partner for East Africa's largest financial institutions.</p>
+        </div>
+        <a href="about.html" class="btn btn-outline" style="margin-top:2rem">Full Company Story <i class="ph ph-arrow-right"></i></a>
+      </div>
+      <div class="reveal reveal-delay-1">
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-year">2022</div>
+            <div class="tl-text"><strong>CDM supply contract</strong> awarded by a Tier 1 bank, the largest single deployment to date.</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-year">2017</div>
+            <div class="tl-text"><strong>Core banking integration</strong> completed with 4 major banking institutions across Kenya.</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-year">2015</div>
+            <div class="tl-text"><strong>Retail CDM deployment</strong> contract signed with a leading retail chain network.</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-year">2014</div>
+            <div class="tl-text"><strong>First CDM introduced</strong> to the Kenyan market — a category first for East Africa.</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-year">2012</div>
+            <div class="tl-text"><strong>Global OEM partnerships</strong> established, forming the foundation of our product portfolio.</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-year">2011</div>
+            <div class="tl-text"><strong>Blue River incorporated</strong> in Nairobi, Kenya with a mandate to modernise East African banking infrastructure.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section">
+  <div class="container">
+    <div class="cta-section reveal">
+      <span class="tag" style="margin-bottom:1.5rem;display:inline-flex;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.12);color:rgba(255,255,255,.7)">
+        <span class="tag-dot" style="background:var(--teal-light)"></span>Let's Work Together
+      </span>
+      <h2 class="display-lg" style="color:white;margin-bottom:1rem;max-width:18ch;margin-inline:auto">
+        Ready to modernise your operations?
+      </h2>
+      <p style="color:rgba(255,255,255,.55);font-size:1.0625rem;line-height:1.65;max-width:46ch;margin-inline:auto;margin-bottom:2.25rem">
+        Talk to our team about your specific requirements across banking hardware, retail technology, software, or support services.
+      </p>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap">
+        <a href="contact.html" class="btn btn-accent">Get in Touch <i class="ph ph-arrow-right"></i></a>
+        <a href="about.html" class="btn btn-ghost">Learn About Us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <div class="nav-logo-icon">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+              <path d="M3 14C5 14 6 11 9 10C12 9 14 7 15 4" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              <circle cx="9" cy="10" r="2.5" fill="white" fill-opacity=".3" stroke="white" stroke-width="1.5"/>
+            </svg>
+          </div>
+          Blue River Tech
+        </div>
+        <p class="footer-tagline">Value-adding business automation for the Financial, Retail, Security and IT sectors in Eastern Africa.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+          <a href="#" class="footer-social" aria-label="Twitter"><i class="ph ph-x-logo"></i></a>
+          <a href="mailto:info@bluerivertech.net" class="footer-social" aria-label="Email"><i class="ph ph-envelope-simple"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Solutions</div>
+        <div class="footer-links">
+          <a href="banking-solutions.html" class="footer-link">Banking Hardware</a>
+          <a href="retail-solutions.html" class="footer-link">Retail Solutions</a>
+          <a href="software.html" class="footer-link">Software &amp; SaaS</a>
+          <a href="support.html" class="footer-link">Support Services</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Company</div>
+        <div class="footer-links">
+          <a href="about.html" class="footer-link">About Us</a>
+          <a href="about.html#milestones" class="footer-link">Milestones</a>
+          <a href="contact.html" class="footer-link">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <div class="footer-contact-item">
+          <i class="ph ph-phone footer-contact-icon"></i>
+          <span>(+254) 741 100 001</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="ph ph-envelope-simple footer-contact-icon"></i>
+          <a href="mailto:info@bluerivertech.net" class="footer-link" style="color:rgba(255,255,255,.55)">info@bluerivertech.net</a>
+        </div>
+        <div class="footer-contact-item">
+          <i class="ph ph-map-pin footer-contact-icon"></i>
+          <span>1st Floor Clifton Park,<br>Mombasa Road, Nairobi</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2024 Blue River Technology Solutions Ltd. All rights reserved.</span>
+      <span>Nairobi, Kenya &nbsp;&bull;&nbsp; Kampala, Uganda</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
